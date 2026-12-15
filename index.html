@@ -578,7 +578,7 @@ footer{border-top:1px solid var(--hair);padding-block:0 28px;color:var(--muted);
     </div>
   </section>
 
-  <div class="railstrip" data-view="start" aria-hidden="true">
+  <div class="railstrip" aria-hidden="true">
     <div class="wordmark">EKBERG SIGNALTEKNIK</div>
     <div class="rail r1"><div class="trailer t1"><svg class="train" viewBox="0 0 640 60" aria-hidden="true">
   <defs>
@@ -1572,6 +1572,9 @@ footer{border-top:1px solid var(--hair);padding-block:0 28px;color:var(--muted);
     let h=(location.hash||'').slice(1); if(!names.has(h)) h='start';
     views.forEach(v=>{ const on=v.dataset.view.split(' ').includes(h); v.classList.toggle('off',!on); v.classList.remove('view-in'); if(on){ void v.offsetWidth; v.classList.add('view-in'); } });
     document.body.classList.toggle('single',h!=='start');
+    // Tåget syns på alla sidor: under hjältedelen på startsidan, annars sist på sidan.
+    const rs=document.querySelector('.railstrip'), hero=document.querySelector('.hero'), mainEl=document.getElementById('top');
+    if(rs&&hero&&mainEl){ if(h==='start'){ if(rs.previousElementSibling!==hero) hero.after(rs); } else if(mainEl.lastElementChild!==rs) mainEl.appendChild(rs); }
     links.forEach(a=>{ if(a.getAttribute('href')==='#'+h) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
     window.scrollTo({top:0,behavior:'instant'});
     window.dispatchEvent(new Event('resize'));
