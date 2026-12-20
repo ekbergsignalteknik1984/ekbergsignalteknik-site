@@ -2,7 +2,7 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc=' 'sha256-tLlL8dxyoE5NbKDBjKlnxrF4oc0k0Fm95NeJt6xtDDk=' 'sha256-Qmr5n5gkk87/dasR8r/lWTY5FTzQd5Dd4UZrhFSNipM=' 'sha256-gbFIRsJaMdS/LLWhOn9nZoQTWJ/FC1+Iwa+xEZX4W4U=' 'sha256-25wnw4SsL1PcZ3ZU7bIbJnOSQKgysse0F60UVFSPXD0=' 'sha256-qCZH0SsUkUjxr9e+FFMOjwsZhS2L4qd93M5+yvErqvg=' 'sha256-oJcI+CqC2cGo8P5S026qP8Jgql3EUcB15L+uQf+41Rw=' 'sha256-GdlOTvSMk/8m7SFfmDv+UCpebUdZRnSuPlvltOVSHiI=' 'sha256-uGr0SiZ1Ps0YCrpbbJ+xLEfmrRo7weMQqs8hlEd2YKk=' 'sha256-gi4VPXzplSlYyCEZGTW1OsDTp30Kp7LwUDzWGTZZIqw=' 'sha256-5+3eLJkdurhqWHshnJ76c8OxD2sP1O1X10zAz5NvDn0=' https://challenges.cloudflare.com; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; connect-src https://forfragan.hidden-frost-4b29.workers.dev https://challenges.cloudflare.com; object-src 'none'; frame-src https://challenges.cloudflare.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc=' 'sha256-tLlL8dxyoE5NbKDBjKlnxrF4oc0k0Fm95NeJt6xtDDk=' 'sha256-Qmr5n5gkk87/dasR8r/lWTY5FTzQd5Dd4UZrhFSNipM=' 'sha256-gbFIRsJaMdS/LLWhOn9nZoQTWJ/FC1+Iwa+xEZX4W4U=' 'sha256-25wnw4SsL1PcZ3ZU7bIbJnOSQKgysse0F60UVFSPXD0=' 'sha256-qCZH0SsUkUjxr9e+FFMOjwsZhS2L4qd93M5+yvErqvg=' 'sha256-oJcI+CqC2cGo8P5S026qP8Jgql3EUcB15L+uQf+41Rw=' 'sha256-GdlOTvSMk/8m7SFfmDv+UCpebUdZRnSuPlvltOVSHiI=' 'sha256-uGr0SiZ1Ps0YCrpbbJ+xLEfmrRo7weMQqs8hlEd2YKk=' 'sha256-gi4VPXzplSlYyCEZGTW1OsDTp30Kp7LwUDzWGTZZIqw=' 'sha256-aOF8dAiDGp5/KsrQ3bGpMY07rxjzC6ldsrh1EXLyHR4=' https://challenges.cloudflare.com; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; connect-src https://forfragan.hidden-frost-4b29.workers.dev https://challenges.cloudflare.com; object-src 'none'; frame-src https://challenges.cloudflare.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -2135,5 +2135,6 @@ footer{border-top:1px solid var(--hair);padding-block:0 28px;color:var(--muted);
   // Vanlig rullning (mobil): när avsnittet syns
   const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting&&!document.body.classList.contains('deck')){ run(e.target); io.unobserve(e.target); } }),{threshold:.15});
   main.querySelectorAll(':scope > section[data-view~="start"]').forEach(x=>io.observe(x));
+  const first=main.querySelector('.dk-on'); if(first) run(first);
 })();
 </script>
