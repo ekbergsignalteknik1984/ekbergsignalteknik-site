@@ -142,7 +142,8 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backgroun
 body:not(.single) #bygghandling .bstats,body:not(.single) #bygghandling .bfeat{display:none}
 
 .cred{margin:14px 0 0;font-size:.88rem;color:var(--muted)}.cred b{color:var(--fg)}
-.s.pilotb{padding:0 0 8px}.pilotbar .tag{display:inline-block;font:800 .66rem var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:var(--brass-ink);background:var(--brass);padding:5px 11px;border-radius:999px}
+.s.pilotb{padding:0 0 8px}
+body:not(.single) #bygghandling{padding-top:28px}.pilotbar .tag{display:inline-block;font:800 .66rem var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:var(--brass-ink);background:var(--brass);padding:5px 11px;border-radius:999px}
 .pilotbar{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:22px 26px;border-radius:18px;border:1px solid color-mix(in srgb,var(--brass) 50%,transparent);background:linear-gradient(110deg,rgba(226,193,126,.14),rgba(10,16,28,.7) 60%)}
 .pilotbar h3{margin:10px 0 6px;font-size:1.35rem}.pilotbar h3 b{color:var(--brass)}.pilotbar h3>span{font-weight:600}
 .pilotbar p{margin:0;color:#C6CEDD;font-size:.92rem;max-width:62ch}
@@ -866,31 +867,6 @@ footer{border-top:1px solid var(--hair);padding-block:0 28px;color:var(--muted);
     </div>
   </section>
 
-  <section class="s prob" id="problem" data-view="start">
-    <div class="wrap">
-      <div class="head">
-        <p class="eyebrow">Problemen – och lösningen</p>
-        <h2>Det här kostar er tid i dag. <em>Så löser vi det.</em></h2>
-      </div>
-      <div class="plist">
-        <div class="phead"><span>I dag</span><span></span><span>Med RitningsStamp</span></div>
-        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>En och en:</b> <span>3 000–4 000 ritningar per projekt signeras för hand.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>En körning:</b> <span>hela leveransen signeras på en gång – upp till 5 000 ritningar.</span></span></p></div>
-        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Fel plats:</b> <span>batchstämpeln hamnar över text eller ritningshuvud.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Fri yta:</b> <span>varje ritning läses för sig – stämpeln hamnar alltid där det är tomt.</span></span></p></div>
-        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Rutan letas fram:</b> <span>Ä-not, B-nummer eller Granskad av – på varje ritning.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Hittas själv:</b> <span>programmet sätter signaturen rätt enligt TRVINFRA-00301.</span></span></p></div>
-        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Bygghandlingen:</b> <span>samma ritningar stämplas tre gånger och sorteras för hand.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Ett klick:</b> <span>tre mappar med rätt stämpel.</span></span></p></div>
-        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Sekretess:</b> <span>ritningarna får inte lämna företaget.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Helt lokalt:</b> <span>ingenting laddas upp.</span></span></p></div>
-      </div>
-      <div class="rulebox rb-short">
-        <div class="rulel">
-          <p class="ruletag">Nytt sedan 28 oktober 2026</p>
-          <h3>TRVINFRA-00301 v18.0: signering på signeringslista</h3>
-          <p>Granskaren signerar för hand på en lista – och signaturen ska då finnas som låst bild på varje pdf. Det gör RitningsSignatur på hela leveransen på en gång.</p>
-        </div>
-        <div class="pcta"><a class="btn btn-gold" href="#kontakt" data-pick="RitningsSignatur">Testa RitningsSignatur gratis</a></div>
-      </div>
-    </div>
-  </section>
-
   <section class="s byg" id="bygghandling" data-view="start bygghandling">
     <div class="wrap">
       <div class="head">
@@ -934,6 +910,33 @@ footer{border-top:1px solid var(--hair);padding-block:0 28px;color:var(--muted);
       </div>
     </div>
   </section>
+
+  <section class="s prob" id="problem" data-view="start">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Problemen – och lösningen</p>
+        <h2>Det här kostar er tid i dag. <em>Så löser vi det.</em></h2>
+      </div>
+      <div class="plist">
+        <div class="phead"><span>I dag</span><span></span><span>Med RitningsStamp</span></div>
+        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>En och en:</b> <span>3 000–4 000 ritningar per projekt signeras för hand.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>En körning:</b> <span>hela leveransen signeras på en gång – upp till 5 000 ritningar.</span></span></p></div>
+        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Fel plats:</b> <span>batchstämpeln hamnar över text eller ritningshuvud.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Fri yta:</b> <span>varje ritning läses för sig – stämpeln hamnar alltid där det är tomt.</span></span></p></div>
+        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Rutan letas fram:</b> <span>Ä-not, B-nummer eller Granskad av – på varje ritning.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Hittas själv:</b> <span>programmet sätter signaturen rätt enligt TRVINFRA-00301.</span></span></p></div>
+        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Bygghandlingen:</b> <span>samma ritningar stämplas tre gånger och sorteras för hand.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Ett klick:</b> <span>tre mappar med rätt stämpel.</span></span></p></div>
+        <div class="prow"><p class="pp"><i aria-hidden="true">✕</i><span><b>Sekretess:</b> <span>ritningarna får inte lämna företaget.</span></span></p><span class="parr" aria-hidden="true">→</span><p class="ps"><i aria-hidden="true">✓</i><span><b>Helt lokalt:</b> <span>ingenting laddas upp.</span></span></p></div>
+      </div>
+      <div class="rulebox rb-short">
+        <div class="rulel">
+          <p class="ruletag">Nytt sedan 28 oktober 2026</p>
+          <h3>TRVINFRA-00301 v18.0: signering på signeringslista</h3>
+          <p>Granskaren signerar för hand på en lista – och signaturen ska då finnas som låst bild på varje pdf. Det gör RitningsSignatur på hela leveransen på en gång.</p>
+        </div>
+        <div class="pcta"><a class="btn btn-gold" href="#kontakt" data-pick="RitningsSignatur">Testa RitningsSignatur gratis</a></div>
+      </div>
+    </div>
+  </section>
+
+  
 
   <section class="s pilotb" data-view="start">
     <div class="wrap"><div class="pilotbar">
