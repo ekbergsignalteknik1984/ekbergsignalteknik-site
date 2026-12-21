@@ -153,10 +153,10 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backgroun
 .vsheet .dB{animation-delay:-4s}.vsheet .dC{animation-delay:-2s}
 @keyframes vsCyc{0%,30%{opacity:1}34%,96%{opacity:0}100%{opacity:1}}
 .vsheet .stp{transform-box:view-box}
-.vsheet .stp.fx{transform:translate(14px,24px);animation:vsFix 2s infinite}
-@keyframes vsFix{0%{transform:translate(14px,24px) scale(1.25);opacity:0}12%{transform:translate(14px,24px) scale(1);opacity:1}100%{transform:translate(14px,24px) scale(1);opacity:1}}
-.vsheet .hit{transform:translate(48px,31px);fill:none;stroke:#ff3b30;stroke-width:2.2;animation:vsHit 2s infinite}
-@keyframes vsHit{0%,10%{opacity:0;transform:translate(48px,31px) scale(.4)}22%{opacity:.95}55%,100%{opacity:0;transform:translate(48px,31px) scale(1.5)}}
+.vsheet .stp.fx{transform:translate(14px,24px);animation:vsFix 6s infinite}
+@keyframes vsFix{0%{transform:translate(14px,24px) scale(1.25);opacity:0}4%{transform:translate(14px,24px) scale(1);opacity:1}31%{transform:translate(14px,24px);opacity:1}32%,65%{transform:translate(14px,24px);opacity:0}66.6%{transform:translate(14px,24px) scale(1.25);opacity:0}70.6%{transform:translate(14px,24px) scale(1);opacity:1}100%{transform:translate(14px,24px);opacity:1}}
+.vsheet .hit{transform:translate(48px,31px);fill:none;stroke:#ff3b30;stroke-width:2.2;animation:vsHit 6s infinite}
+@keyframes vsHit{0%,3%{opacity:0;transform:translate(48px,31px) scale(.4)}7%{opacity:.95}18%,66.6%{opacity:0;transform:translate(48px,31px) scale(1.5)}66.7%,69.6%{opacity:0;transform:translate(48px,31px) scale(.4)}73.6%{opacity:.95}85%,100%{opacity:0;transform:translate(48px,31px) scale(1.5)}}
 .vsheet .stp.mv{animation:vsMove 6s infinite}
 @keyframes vsMove{
  0%{transform:translate(122px,14px) scale(1.3);opacity:0} 4%{transform:translate(122px,14px) scale(1);opacity:1} 31%{transform:translate(122px,14px);opacity:1}
