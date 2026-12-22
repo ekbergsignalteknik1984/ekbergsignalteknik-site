@@ -2303,6 +2303,10 @@ h1 em,.hero h1 em,h2 em{background-size:220% 100%;animation:fxGrad 7s ease-in-ou
 .sc-new{animation:fxPulse 3.2s ease-in-out infinite}
 @keyframes fxPulse{0%,100%{box-shadow:0 0 0 0 rgba(226,193,126,0)}50%{box-shadow:0 0 0 6px rgba(226,193,126,.10),0 0 40px -6px rgba(226,193,126,.35)}}
 @media (prefers-reduced-motion: reduce){.fx-ring,.btn-gold::after,h1 em,h2 em,.sc-new{animation:none!important}.fx-pre{opacity:1;transform:none;filter:none}.fx-glow{display:none}}
+
+/* Gradienttext: plats för nedstaplar (g, j, p) så att de inte klipps */
+.brand b,.astats b,.whyc .whyn{padding-bottom:.16em;margin-bottom:-.16em}
+.hero h1 em,h2 em{padding-bottom:.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 </style>
 <script>
 (()=>{
