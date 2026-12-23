@@ -350,6 +350,7 @@ body.single main>section.s{padding-top:56px!important;min-height:calc(100vh - 16
 .agrid{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:start}.agrid>*{min-width:0}
 .aid{position:sticky;top:110px;border:1px solid var(--line);border-radius:20px;padding:30px;background:linear-gradient(160deg,rgba(226,193,126,.10),rgba(94,230,255,.05) 60%,var(--surface));backdrop-filter:blur(14px);display:grid;gap:6px;box-shadow:0 30px 80px -40px rgba(0,0,0,.9)}
 .mono-badge{width:92px;height:92px;border-radius:24px;display:grid;place-items:center;font:800 2.2rem var(--f-display);color:var(--brass-ink);background:linear-gradient(135deg,#F6E2B0,#C9A35C);box-shadow:0 0 50px -10px rgba(226,193,126,.6);margin-bottom:14px}
+.aphoto{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:16px;border:1px solid var(--line);background:#000;box-shadow:0 0 50px -18px rgba(226,193,126,.55);margin-bottom:14px}
 .aname{font:700 1.5rem var(--f-display)}.arole{color:var(--muted);font-size:.92rem}
 .astats{display:grid;gap:14px;margin-top:18px;border-top:1px solid var(--hair);padding-top:18px}
 .astats b{display:block;font:800 1.6rem var(--f-display);background:linear-gradient(100deg,#F6E2B0,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -362,7 +363,7 @@ body.single main>section.s{padding-top:56px!important;min-height:calc(100vh - 16
 .tl li{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:baseline}
 .tl span{font-family:var(--f-mono);font-size:.8rem;color:var(--cyan)}
 .tl b{display:block}.tl small{color:var(--muted);font-size:.86rem}
-@media (max-width:860px){.agrid{grid-template-columns:1fr}.aid{position:static}}
+@media (max-width:860px){.agrid{grid-template-columns:1fr}.aid{position:static}.aphoto{max-width:240px}}
 /* Framtidståg */
 .wordmark{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(2rem,6.2vw,6.4rem)/1 var(--f-display);letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(226,193,126,.22);background:linear-gradient(90deg,rgba(94,230,255,.10),rgba(226,193,126,.16),rgba(94,230,255,.10));-webkit-background-clip:text;background-clip:text;pointer-events:none;animation:wm 14s ease-in-out infinite alternate}
 @keyframes wm{from{transform:translateX(-2%)}to{transform:translateX(2%)}}
@@ -1595,7 +1596,7 @@ footer{border-top:1px solid var(--hair);padding-block:0 28px;color:var(--muted);
       </div>
       <div class="agrid">
         <aside class="aid">
-          <div class="mono-badge" aria-hidden="true">IE</div>
+          <img class="aphoto" src="ilian-ekberg.jpg" alt="Ilian Ekberg, grundare av Ekberg Signalteknik" width="640" height="800" loading="lazy" decoding="async">
           <p class="aname">Ilian Ekberg</p>
           <p class="arole">Grundare · Signalprojektör</p>
           <div class="astats">
